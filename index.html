@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevPortfolio — Projects</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  
+  <div class="noise-overlay"></div>
+
+  
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-bracket">&lt;</span>Dev<span class="logo-accent">Portfolio</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#github-section">GitHub</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  
+  <header class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-content reveal">
+      <div class="hero-badge"><i class="fa-solid fa-circle-dot pulse-dot"></i> Available for work</div>
+      <h1 class="hero-title">
+        My <span class="gradient-text">Projects</span><br />Showcase
+      </h1>
+      <p class="hero-sub">Crafted with code, fueled by curiosity — explore real-world projects with live demos and open-source code.</p>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num" data-target="9">0</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num" data-target="4">0</span><span class="stat-label">Categories</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num" data-target="1596">0</span><span class="stat-label">GitHub Stars</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  
+  <section class="controls-section" id="projects">
+    <div class="container">
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search projects, tech, categories…" />
+          <button class="clear-search" id="clearSearch" aria-label="Clear">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="All">All</button>
+          <button class="chip" data-filter="Web"><i class="fa-solid fa-globe"></i> Web</button>
+          <button class="chip" data-filter="Mobile"><i class="fa-solid fa-mobile-screen"></i> Mobile</button>
+          <button class="chip" data-filter="AI"><i class="fa-solid fa-brain"></i> AI</button>
+          <button class="chip" data-filter="Python"><i class="fa-brands fa-python"></i> Python</button>
+        </div>
+        <div class="view-toggle">
+          <button class="view-btn active" id="gridView" title="Grid view"><i class="fa-solid fa-grip"></i></button>
+          <button class="view-btn" id="listView" title="List view"><i class="fa-solid fa-list"></i></button>
+        </div>
+      </div>
+      <div class="results-info" id="resultsInfo"></div>
+    </div>
+  </section>
+
+  
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">★ Highlighted Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="featured-grid" id="featuredGrid">
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="projects-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// All Work</span>
+        <h2 class="section-title">All Projects</h2>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        
+      </div>
+      <div class="no-results hidden" id="noResults">
+        <div class="no-results-inner">
+          <i class="fa-solid fa-folder-open"></i>
+          <h3>No Projects Found</h3>
+          <p>Try different keywords or category filters.</p>
+          <button class="btn-reset" id="resetBtn">Reset Filters</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="github-section" id="github-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fa-brands fa-github"></i> GitHub API</span>
+        <h2 class="section-title">Live GitHub Repos</h2>
+        <p class="section-desc">Auto-fetched directly from GitHub API</p>
+      </div>
+      <div class="github-input-row">
+        <input type="text" id="githubUsername" class="github-input" placeholder="Enter GitHub username…" value="KhadijaCodes-hub" />
+        <button class="btn-fetch" id="fetchGithubBtn"><i class="fa-brands fa-github"></i> Fetch Repos</button>
+      </div>
+      <div class="github-grid" id="githubGrid">
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-card" id="lightboxCard">
+      <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+      <div class="lightbox-body" id="lightboxBody"></div>
+    </div>
+  </div>
+
+  
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>

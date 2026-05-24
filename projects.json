@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Full-Stack App",
+    "description": "A complete eCommerce web application with product listing, cart management, and user authentication. Built with HTML, CSS, JavaScript on the frontend and FastAPI + MongoDB on the backend.",
+    "image_url": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/ecommerce-fullstack-design",
+    "github_link": "https://github.com/KhadijaCodes-hub/ecommerce-fullstack-design",
+    "category": "Full-Stack",
+    "technologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "FastAPI",
+      "MongoDB"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 2,
+    "title": "FastAPI Social Media API",
+    "description": "A RESTful API for a mini social media platform featuring user authentication, post creation, and voting. Built with FastAPI, PostgreSQL, and SQLAlchemy.",
+    "image_url": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/Fastapi-Social-Media-API",
+    "github_link": "https://github.com/KhadijaCodes-hub/Fastapi-Social-Media-API",
+    "category": "Python",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "JWT Auth"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 3,
+    "title": "Services Admin Panel",
+    "description": "A full-stack admin dashboard for managing business services. Features secure JWT authentication, image uploads, and a responsive UI built with Node.js, Express, MySQL, and Vanilla JS.",
+    "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/services-admin-panel",
+    "github_link": "https://github.com/KhadijaCodes-hub/services-admin-panel",
+    "category": "Full-Stack",
+    "technologies": [
+      "Node.js",
+      "Express",
+      "MySQL",
+      "JWT Auth",
+      "JavaScript"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 4,
+    "title": "ProjectHub Portfolio Filter",
+    "description": "A modern project filtering system for web portfolios. Lets users filter projects by category (Web, Mobile, AI, Python), search by keywords or tags, and view responsive project cards.",
+    "image_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/projecthub-portfolio-filter",
+    "github_link": "https://github.com/KhadijaCodes-hub/projecthub-portfolio-filter",
+    "category": "Web",
+    "technologies": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Search & Filter"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 5,
+    "title": "NovaSaaS Pricing Page",
+    "description": "A dynamic SaaS pricing page that fetches plans from a mock JSON API. Features billing toggle, currency switcher, skeleton loading, error handling, and custom toast notifications.",
+    "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/novasaas-pricing",
+    "github_link": "https://github.com/KhadijaCodes-hub/novasaas-pricing",
+    "category": "Web",
+    "technologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "REST API",
+      "JSON"
+    ],
+    "featured": false,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 6,
+    "title": "Dynamic Image Gallery",
+    "description": "A backend-driven image gallery with a Node.js REST API, category filtering, search, lazy loading, infinite scroll, and lightbox modal.",
+    "image_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/dynamic-image-gallery",
+    "github_link": "https://github.com/KhadijaCodes-hub/dynamic-image-gallery",
+    "category": "Full-Stack",
+    "technologies": [
+      "Node.js",
+      "REST API",
+      "JavaScript",
+      "Lazy Loading"
+    ],
+    "featured": false,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 7,
+    "title": "Lightbox Gallery",
+    "description": "An interactive fullscreen lightbox gallery with smooth navigation, zoom, slideshow mode, and full keyboard support — built in pure JavaScript.",
+    "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/lightbox-gallery",
+    "github_link": "https://github.com/KhadijaCodes-hub/lightbox-gallery",
+    "category": "Web",
+    "technologies": [
+      "JavaScript",
+      "CSS3",
+      "HTML5",
+      "Accessibility"
+    ],
+    "featured": false,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 8,
+    "title": "Food Waste Redistribution System",
+    "description": "A system designed to reduce food waste by connecting surplus food providers — restaurants, events, households — with NGOs and people in need.",
+    "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/Food-Waste-Redistribution-System",
+    "github_link": "https://github.com/KhadijaCodes-hub/Food-Waste-Redistribution-System",
+    "category": "Web",
+    "technologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Responsive Design"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 9,
+    "title": "Animated Cards UI",
+    "description": "A modern animated cards UI featuring fade-in, slide-up, GSAP ScrollTrigger, AOS animations, 3D tilt hover effects, modal popups, and a fully responsive grid layout.",
+    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/animated-cards-ui",
+    "github_link": "https://github.com/KhadijaCodes-hub/animated-cards-ui",
+    "category": "Web",
+    "technologies": [
+      "CSS3",
+      "JavaScript",
+      "GSAP",
+      "AOS",
+      "3D Animations"
+    ],
+    "featured": false,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 10,
+    "title": "FastAPI Blog with Authentication",
+    "description": "A full-stack blog application built with FastAPI and Python. Features user authentication, blog post creation, SQLite database integration, and RESTful API endpoints for complete CRUD operations.",
+    "image_url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/-FastAPI-based-blog-application-with-user-authentication",
+    "github_link": "https://github.com/KhadijaCodes-hub/-FastAPI-based-blog-application-with-user-authentication",
+    "category": "Python",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "JWT Auth",
+      "REST API"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 11,
+    "title": "Flask Blog Application",
+    "description": "A full-featured blog application built with Python and Flask, supporting user authentication, post creation and editing, an admin dashboard, and responsive design.",
+    "image_url": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/python_flask_blog",
+    "github_link": "https://github.com/KhadijaCodes-hub/python_flask_blog",
+    "category": "Python",
+    "technologies": [
+      "Python",
+      "Flask",
+      "Authentication",
+      "Admin Dashboard"
+    ],
+    "featured": true,
+    "stars": 0,
+    "forks": 0
+  },
+  {
+    "id": 12,
+    "title": "UPI Payment QR Generator",
+    "description": "A Python project that generates QR codes for UPI-based payments including PhonePe, Paytm, and Google Pay. Users enter their UPI ID and QR codes are created and saved automatically.",
+    "image_url": "https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=600&q=80",
+    "live_demo_link": "https://github.com/KhadijaCodes-hub/UPI-Payment-QR-Generator",
+    "github_link": "https://github.com/KhadijaCodes-hub/UPI-Payment-QR-Generator",
+    "category": "Python",
+    "technologies": [
+      "Python 3",
+      "QR Code",
+      "UPI",
+      "File I/O"
+    ],
+    "featured": false,
+    "stars": 0,
+    "forks": 0
+  }
+]
